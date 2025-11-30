@@ -1,0 +1,20 @@
+<suite name="automation test">
+	<test name="class work">
+		<packages>
+			<package name="com.classwok.testng">
+
+			</package>
+		</packages>
+	</test>
+	<test name = "homework">
+		<classes>
+			<class name="com.homework.testng.Dropdown"> </class>
+			<class name="com.homework.testng.HomeworkScriptOne"> </class>
+			<class name="com.homework.testng.LearnIFrame"> </class>
+			<class name="com.homework.testng.LearnScroll"> </class>
+			<class name="com.homework.testng.MouseHover"> </class>
+
+
+		</classes>
+	</test>
+</suite>

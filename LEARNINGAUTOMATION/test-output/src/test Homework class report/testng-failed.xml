@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [src/test Homework class report]">
+  <test thread-count="5" name="home work(failed)">
+    <classes>
+      <class name="com.homework.testng.LearningFileUpload">
+        <methods>
+          <include name="radioButtonAndCheckbox"/>
+          <include name="setUp"/>
+          <include name="close"/>
+        </methods>
+      </class> <!-- com.homework.testng.LearningFileUpload -->
+    </classes>
+  </test> <!-- home work(failed) -->
+</suite> <!-- Failed suite [src/test Homework class report] -->

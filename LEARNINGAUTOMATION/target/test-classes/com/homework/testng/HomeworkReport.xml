@@ -1,0 +1,10 @@
+<suite name="src/test Homework class report">
+	<test name="home work">
+
+		<packages>
+			<package name="com.homework.testng">
+			</package>
+		</packages>
+
+	</test>
+</suite>
